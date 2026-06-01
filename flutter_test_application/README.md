@@ -28,3 +28,7 @@ flutter run -d {device name}
 ### VSC UI 사용
 
 F5 -> Device 선택 -> 실행
+
+## 웹앱으로 개발시 Github 무료 호스팅 방법
+
+[Link](https://codewithandrea.com/articles/flutter-web-github-pages/)

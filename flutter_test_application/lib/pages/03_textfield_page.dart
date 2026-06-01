@@ -37,11 +37,11 @@ class _TextFieldPageState extends State<TextFieldPage> {
           Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              TextField(controller: nameController, decoration: const InputDecoration(border: OutlineInputBorder(), labelText: "이름 입력"),),
+              TextField(controller: nameController, decoration: const InputDecoration(border: OutlineInputBorder(), labelText: "Name")),
               const SizedBox(height: 20),
-              ElevatedButton(onPressed: submitName, child: const Text("확인")),
+              ElevatedButton(onPressed: submitName, child: const Text("Submit")),
               const SizedBox(height: 20),
-              Text("안녕하세요 $name님", style: const TextStyle(fontSize: 24))
+              Text(name.isEmpty ? "Please enter your name" : "Hello! $name.", style: const TextStyle(fontSize: 24))
             ]
           )
         )
