@@ -17,7 +17,7 @@ class UiPage extends StatelessWidget {
               children: [
                 Icon(Icons.flutter_dash, size: 100),
                 SizedBox(width: 20),
-                Text("Flutter Study~", style: TextStyle(fontSize: 24))
+                Text("Flutter Study", style: TextStyle(fontSize: 24))
               ]
             ),
             SizedBox(height: 20),
