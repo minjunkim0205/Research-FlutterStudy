@@ -30,7 +30,7 @@ class _DetailPageState extends State<DetailPage> {
 
     return Scaffold(
       appBar: 
-      AppBar(title: const Text("04 Detail")),
+      AppBar(title: const Text("Detail")),
       body: 
       Center(
         child: 
